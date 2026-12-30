@@ -501,11 +501,12 @@ body > canvas {
 }
 
 /* Layer 1: Full-width background picture for the Featured section */
-#featured {
+section#featured.section.alt-bg {
   position: relative;
+  background-color: var(--bg-alt);
   background-image:
     linear-gradient(rgba(9, 9, 11, 0.55), rgba(9, 9, 11, 0.55)),
-    url("assets/primal-bg.png");
+    url("assets/primal-9.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
